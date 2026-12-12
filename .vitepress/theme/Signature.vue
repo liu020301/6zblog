@@ -38,7 +38,7 @@ onUnmounted(() => clearTimeout(timeout))
 </template>
 
 <style scoped>
-h1 { margin: 0; font: bold min(12vw, 172px)/1 'Times New Roman', serif }
+h1 { margin: 0; font: bold clamp(58px, 7vw, 82px)/1 'Times New Roman', serif }
 .signature { position: relative; font: inherit; letter-spacing: -.04em; color: inherit }
 span, .scarf { color: var(--accent) }
 svg { pointer-events: none; position: absolute; bottom: .15em; left: -.06em; width: .45em; opacity: 0; transition: opacity .3s }
@@ -61,7 +61,7 @@ svg { pointer-events: none; position: absolute; bottom: .15em; left: -.06em; wid
 @keyframes swing { from { transform: rotate(-32deg) } to { transform: rotate(24deg) } }
 @keyframes hide { to { opacity: 0 } }
 @keyframes show { to { opacity: 1 } }
-@media (max-width: 740px) { h1 { font-size: 22vw } }
+@media (max-width: 740px) { h1 { font-size: min(16vw, 68px) } }
 @media (prefers-reduced-motion: reduce) {
   .active svg * { animation: none !important }
   .ladder, .arms, .steps { display: none }

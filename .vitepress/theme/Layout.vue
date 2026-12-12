@@ -20,8 +20,8 @@ const about = withBase('/about-me.html')
   <header>
     <a class="brand" :href="withBase('/')" aria-label="6z 首页">6z</a>
     <nav>
-      <a :href="withBase('/#projects')">Projects</a>
-      <a :href="withBase('/#notes')">Notes</a>
+      <a :href="withBase('/projects.html')">Projects</a>
+      <a :href="withBase('/notes.html')">Notes</a>
       <a :href="about">About</a>
       <button class="sun" :aria-label="isDark ? '切换浅色' : '切换深色'" @click="isDark = !isDark"></button>
     </nav>
@@ -30,11 +30,9 @@ const about = withBase('/about-me.html')
     <div class="hero">
       <div>
         <Signature />
-        <p class="role">Software developer</p>
         <p class="motto">写写代码，记记生活</p>
         <div class="links">
           <a :href="github">GitHub ↗</a>
-          <a :href="about">关于我 →</a>
         </div>
       </div>
       <figure>
@@ -42,14 +40,16 @@ const about = withBase('/about-me.html')
         <figcaption>Fig. 01　A lone hiker on the dune.</figcaption>
       </figure>
     </div>
-    <section id="projects">
-      <h2>Selected work</h2>
+  </main>
+  <main v-else-if="frontmatter.listing" class="listing">
+    <section v-if="frontmatter.listing === 'projects'" id="projects">
+      <h1>Selected work</h1>
       <a v-for="([name, lang], i) in projects" :key="name" class="row" :href="github + '/' + name">
         <small>0{{ i + 1 }}</small>{{ name }}<span>{{ lang }}　↗</span>
       </a>
     </section>
-    <section id="notes">
-      <h2>Notes</h2>
+    <section v-else id="notes">
+      <h1>Notes</h1>
       <a v-for="([title, category, url], i) in notes" :key="url" class="row" :href="withBase(url)">
         <small>0{{ i + 1 }}</small>{{ title }}<span>{{ category }}　→</span>
       </a>
@@ -60,5 +60,5 @@ const about = withBase('/about-me.html')
     <Content v-else />
     <a :href="withBase('/')">← 返回首页</a>
   </main>
-  <footer>© Zehao.L <a href="#app">Back to top ↑</a></footer>
+  <footer v-if="!frontmatter.home">© Zehao.L <a href="#app">Back to top ↑</a></footer>
 </template>
