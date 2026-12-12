@@ -8,6 +8,7 @@ const projects = [
   ['Tile2Net-Inspector', 'Python']
 ]
 const notes = [
+  ['省下来的时间，归谁？', '随笔', '/life/ai-and-code.html'],
   ['LiteDB 文档', '技术', '/LiteDB 文档.html'],
   ['为什么', '随笔', '/life/为什么.html'],
   ['随便写写', '随笔', '/life/随便写写.html']

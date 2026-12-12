@@ -63,3 +63,9 @@ td, th { border: 1px solid var(--rule); padding: .4em }
   .row small { width: 10% }
   .row span { font-size: 13px }
 }
+#notes .row small { flex-shrink: 0 }
+#notes .row span { white-space: nowrap; padding-left: .6em }
+.article:has(.essay-date) { max-width: 660px; line-height: 2 }
+.article:has(.essay-date) h1 { font-size: clamp(24px, 5vw, 32px); margin-bottom: 0 }
+.essay-date { font-size: 14px; opacity: .7; margin: 6px 0 36px }
+.article:has(.essay-date) h2 { font-size: 1.2em; margin-top: 2.2em }
