@@ -24,7 +24,7 @@ description: 本科时，我不敢相信 ChatGPT 给出的作业答案。几年�
 
 倒是有一次它没帮上忙，我记得特别清楚。
 
-本科上 Operating Systems 的时候，教授上课就给我们讲讲 OS 的原理，讲着讲着，突然扔给我们一个 Project Assignment。大名鼎鼎的 CSAPP 里的 Malloc Lab，让我们用 C 手搓一个 memory allocator，也就是 malloc、realloc、free 那一套。
+本科上 Operating Systems 的时候，教授上课就给我们讲讲 OS 的原理，讲着讲着，突然扔给我们一个 Lab Assignment。大名鼎鼎的 CSAPP 里的 Malloc Lab，让我们用 C 手搓一个 memory allocator，也就是 malloc、realloc、free 那一套。
 
 我拿到作业一看，完全无从下手。上课讲的那些东西，跟我要写的这几个函数到底有什么关系？我愣是没联系起来。
 
