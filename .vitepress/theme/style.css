@@ -69,3 +69,12 @@ td, th { border: 1px solid var(--rule); padding: .4em }
 .article:has(.essay-date) h1 { font-size: clamp(24px, 5vw, 32px); margin-bottom: 0 }
 .essay-date { font-size: 14px; opacity: .7; margin: 6px 0 36px }
 .article:has(.essay-date) h2 { font-size: 1.2em; margin-top: 2.2em }
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter { animation: page-in 240ms cubic-bezier(.22, .75, .3, 1) }
+  @keyframes page-in {
+    from { opacity: .18; transform: translateY(5px) }
+    to { opacity: 1; transform: translateY(0) }
+  }
+  nav a, .links a, .row { transition: color 160ms ease }
+}
