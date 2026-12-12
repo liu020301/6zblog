@@ -38,6 +38,7 @@ const about = withBase('/about-me.html')
       </div>
       <figure>
         <img :src="withBase('/ascent.png')" width="1448" height="1086" alt="朱红的太阳下，一位背包客独自登坡">
+        <figcaption>纸上得来终觉浅，绝知此事要躬行</figcaption>
       </figure>
     </div>
   </main>
